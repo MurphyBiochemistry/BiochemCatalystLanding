@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+
+        <title> BiochemCatalyst</title>
+
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #2b3950;
+            }
+
+            main {
+                width: 90%;
+                margin: 20px auto;
+                padding: 10px 20px 10px 15px;
+                border-radius: 15px;
+                min-height: 100vh;
+                background-color: white;
+            }
+
+            .hero {
+                text-align: center;
+                margin-bottom: 40px;
+            }
+
+            .features {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 25px;
+            }
+
+            .features div {
+                background: #f5f7fa;
+                padding: 20px;
+                border-radius: 10px;
+            }
+
+            .cta {
+                text-align: center;
+                margin-top: 50px;
+            }
+
+            header {
+                height: auto;
+            }
+
+            header nav {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+                background-color: #2b3950;
+                padding: 0 8% 0 6%;
+            }
+
+            header img {
+                    width: 100px;
+                    height: 100px;
+                    border-radius: 20px;
+                    margin: 5px 0 0 0;
+                    transition: transform 0.2s ease, box-shadow 0.2s ease;
+                    cursor: pointer;
+            }
+
+            header img:hover {
+                transform: scale(1.05);
+                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            }
+
+            header ul {
+                display: flex;
+                flex-direction: row;
+                list-style: none;
+            }
+
+            header ul li {
+                margin: 0 10px 0 10px;
+                position: relative;
+            }
+
+            header ul li ul {
+                display: none;
+                position: absolute;
+                background-color: #2b3950;
+                flex-direction: column;
+                padding: 10px 0 10px 0;
+                border-top: 1px solid lightgrey;
+
+            }
+
+            header ul li ul li {
+                margin: 0 10px 0 10px;
+                padding: 5px 0 5px 0;
+
+            }
+
+            header ul li:hover > ul {
+                display: flex;
+            }
+
+            header a {
+                text-decoration: none;
+                color: #c6e4ff;
+                transition: color 0.2s ease;
+            }
+
+            header a:hover {
+                color: #5280e4;
+            }
+
+            footer nav {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                background-color: #2b3950;
+                padding: 0 10% 0 6%;
+                height: auto;
+                margin: -8px;
+            }
+
+            .products {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                height: auto;
+            }
+
+            .products div {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                height: auto;
+            }
+
+            footer div {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            footer h4 {
+                color: #c6e4ff;
+                margin: 10px 0 10px 0;
+                font-size: 0.9rem;
+            }
+
+            footer h5 {
+                color: #c6e4ff;
+                margin: 10px 0 10px 0;
+                font-size: 0.8rem;
+            }
+
+            footer ul {
+                display: flex;
+                flex-direction: column;
+                list-style: none;
+            }
+
+            footer ul li {
+                margin: 4px 10px 4px 10px;
+                color: #c6e4ff;
+                font-size: 0.8rem;
+            }
+
+            footer a {
+                text-decoration: none;
+                color: #c6e4ff;
+                transition: color 0.2s ease;
+                font-size: 0.8rem;
+            }
+
+            footer a:hover {
+                color: #5280e4;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a href="">
+                    <img src="logo.png" alt="Logo Light Mode">
+                </a>
+                <ul>
+                    <li>
+                        <a href=""></a>
+                        <ul>
+                            <li><a href=""></a></li>
+                            <li><a href=""></a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <h1>BiochemCatalyst</h1>
+                <h3>comming soon...</h3>
+                <p>
+                    A unified platform for modern biochemistry workflows - combining easy to digest reagent information,
+                    protocol management, interactive experiment design, and secure lab documentation.
+                </p>
+            </section>
+
+            <section class="features">
+                <div>
+                    <h2>Reagents</h2>
+                    <p>
+                        Easy to digest reagent information, similar to safety data sheet but only what you really need to know. <br> 
+                        Chemical arrives, look how to store. <br> 
+                        Planning experiment, look what protection you need and how the chemical behaves.
+                    </p>
+                </div>
+
+                <div>
+                    <h2>Protocols</h2>
+                    <p>
+                        A collection of infos for all who want to remind themselves of how e specific method works in detail. <br>
+                        Also perfect for students.
+                    </p>
+                </div>
+
+                <div>
+                    <h2>Interactive Formulations & Procedures</h2>
+                    <p>
+                        Interactive Protocols for chemical formulations and lab procedures. <br>
+                        Adjust parameters such as concentration or volume for formulations. <br>
+                        Adjust what buffers to use for protocol. <br> <br>
+                        Use included growth time calculators, master mix calculators, timers and checklist style protocols. <br>
+                        This way you never again miss a step or question yourself, whether you already washed three times or just two times. <br>
+                        Chreate reproducible results every time.
+                    </p>
+                </div>
+
+                <div>
+                    <h2>Electronic Lab Notebook (ELN)</h2>
+                    <p>
+                        Document experiments, track results, and maintain a complete research history with an integrated, searchable lab notebook.
+                    </p>
+                </div>
+
+                <div>
+                    <h2>Secure File & Data Storage</h2>
+                    <p>
+                        Store experimental data, files, and inventories in a centralized and structured system, designed for scientific workflows.
+                    </p>
+                </div>
+
+                <div>
+                    <h2>Custom Procedure Builder</h2>
+                    <p>
+                        Design and automate complex experimental pipelines with a flexible builder. <br>
+                        Concatenate supplied protocols or start fresh and combine custom steps, reuse components, and create reproducible workflows with timers, info boxes and more.<br>
+                    </p>
+                </div>
+            </section>
+
+            <section class="cta">
+                <h2>Accelerate Your Research</h2>
+                <p>
+                    BiochemCatalyst brings together everything you need to design, document,
+                    and execute biochemical workflows - all in one platform.
+                </p>
+            </section>
+        </main>
+
+
+        <footer class="footer">
+            <nav>
+                <div class="products">                    
+                    <div>
+                        <div>
+                            <ul>
+                                <h4><a href="">BiochemSheets</a></h4>
+                                <li><a href="">Reagents</a></li>
+                                <li><a href="">Methods</a></li>
+                                <h4><a href="">BiochemProtocols</a></h4>
+                                <li><a href="">Formulations</a></li>
+                                <li><a href="">Procedures</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <ul>
+                                <h4><a href="">BiochemPipelines</a></h4>
+                                <li><a href="">Concatenations</a></li>
+                                <li><a href="">Builder</a></li>
+                                <h4><a href="">BiochemLabbook</a></h4>
+                                <li><a href="">Journal</a></li>
+                                <li><a href="">Notes</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <ul>
+                                <h4><a href="">BiochemArchive</a></h4>
+                                <li><a href="">Files</a></li>
+                                <li><a href="">Inventory</a></li>
+                                <h4><a href="">Administrators</a></h4>
+                                <li><a href="">User management</a></li>
+                                <li><a href="">Database management</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <ul>
+                        <h4>Murphy Biochemistry UG (haftungsbeschränkt)</h4>
+                        <li>Schulterblatt 130</li>
+                        <li>20357 Hamburg</li>
+                        <h5>Commercial Register:</h5>
+                        <li>District court Hamburg, HRB 197886</li>
+                        <h5>Represented by:</h5>
+                        <li>Spike Murphy Müller</li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <h4>Legal Information</h4>
+                        <li><a href="">Legal Notice</a></li>
+                        <li><a href="">Privacy Policy</a></li>
+                        <li><a href="">Terms of Use</a></li>
+                        <h4></h4>
+                        <li><a href="">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+        </footer>
+    </body>
+</html>
